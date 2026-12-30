@@ -1,0 +1,7 @@
+channel_id,channel_name,channel_group,cac_estimate_inr
+1,Organic Search,Inbound,240
+2,Paid Search,Paid Digital,680
+3,Meta Ads,Paid Social,590
+4,Referral,Organic Advocacy,180
+5,Field Sales,Outbound B2B,1450
+6,Partner API,Ecosystem,320

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="980" height="520" fill="#ffffff"/>
+<text x="32" y="36" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">Segment Comparison with 95% Wilson Confidence Intervals</text>
+<text x="32" y="56" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#475569">All group differences are statistically significant (χ² / two-proportion z-tests, p &lt; 1e-10)</text>
+<g transform="translate(32,80)">
+  <rect width="442" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="16" y="24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">By Customer Segment (E2E)</text>
+  <text x="124" y="69.66666666666667" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">B2B_Enterprise</text>
+  <rect x="132" y="54.7" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="54.7" width="186.4" height="22.0" rx="3" fill="#0369a1" opacity="0.88"/>
+  <line x1="309.0" y1="65.7" x2="327.7" y2="65.7" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="309.0" y1="61.7" x2="309.0" y2="69.7" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="327.7" y1="61.7" x2="327.7" y2="69.7" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="69.66666666666667" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">54.3% <tspan font-weight="400" fill="#64748b">(1,295)</tspan></text>
+  <text x="124" y="121.00000000000001" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">B2B_SMB</text>
+  <rect x="132" y="106.0" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="106.0" width="103.2" height="22.0" rx="3" fill="#0369a1" opacity="0.88"/>
+  <line x1="229.5" y1="117.0" x2="241.1" y2="117.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="229.5" y1="113.0" x2="229.5" y2="121.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="241.1" y1="113.0" x2="241.1" y2="121.0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="121.00000000000001" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">30.1% <tspan font-weight="400" fill="#64748b">(2,828)</tspan></text>
+  <text x="124" y="172.33333333333334" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">D2C_Individual</text>
+  <rect x="132" y="157.3" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="157.3" width="57.8" height="22.0" rx="3" fill="#0369a1" opacity="0.88"/>
+  <line x1="185.7" y1="168.3" x2="194.2" y2="168.3" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="185.7" y1="164.3" x2="185.7" y2="172.3" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="194.2" y1="164.3" x2="194.2" y2="172.3" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="172.33333333333334" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">16.8% <tspan font-weight="400" fill="#64748b">(3,514)</tspan></text>
+</g>
+<g transform="translate(506,80)">
+  <rect width="442" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="16" y="24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">By City Tier (E2E)</text>
+  <text x="124" y="82.5" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Tier 1</text>
+  <rect x="132" y="67.5" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="67.5" width="150.9" height="22.0" rx="3" fill="#0f766e" opacity="0.88"/>
+  <line x1="277.0" y1="78.5" x2="289.0" y2="78.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="277.0" y1="74.5" x2="277.0" y2="82.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="289.0" y1="74.5" x2="289.0" y2="82.5" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="82.5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">30.2% <tspan font-weight="400" fill="#64748b">(5,608)</tspan></text>
+  <text x="124" y="159.5" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Tier 2</text>
+  <rect x="132" y="144.5" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="144.5" width="111.4" height="22.0" rx="3" fill="#0f766e" opacity="0.88"/>
+  <line x1="234.6" y1="155.5" x2="252.7" y2="155.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="234.6" y1="151.5" x2="234.6" y2="159.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="252.7" y1="151.5" x2="252.7" y2="159.5" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="159.5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">22.3% <tspan font-weight="400" fill="#64748b">(2,029)</tspan></text>
+</g>
+<g transform="translate(32,300)">
+  <rect width="442" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="16" y="24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">By Acquisition Channel (E2E)</text>
+  <text x="124" y="56.833333333333336" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Partner API</text>
+  <rect x="132" y="45.1" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="45.1" width="183.7" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="303.8" y1="52.8" x2="327.7" y2="52.8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="303.8" y1="48.8" x2="303.8" y2="56.8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="327.7" y1="48.8" x2="327.7" y2="56.8" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="56.833333333333336" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">50.2% <tspan font-weight="400" fill="#64748b">(905)</tspan></text>
+  <text x="124" y="82.5" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Field Sales</text>
+  <rect x="132" y="70.8" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="70.8" width="161.6" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="281.0" y1="78.5" x2="306.4" y2="78.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="281.0" y1="74.5" x2="281.0" y2="82.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="306.4" y1="74.5" x2="306.4" y2="82.5" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="82.5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">44.1% <tspan font-weight="400" fill="#64748b">(782)</tspan></text>
+  <text x="124" y="108.16666666666667" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Referral</text>
+  <rect x="132" y="96.5" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="96.5" width="129.0" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="250.3" y1="104.2" x2="272.1" y2="104.2" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="250.3" y1="100.2" x2="250.3" y2="108.2" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="272.1" y1="100.2" x2="272.1" y2="108.2" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="108.16666666666667" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">35.2% <tspan font-weight="400" fill="#64748b">(988)</tspan></text>
+  <text x="124" y="133.83333333333334" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Organic Search</text>
+  <rect x="132" y="122.1" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="122.1" width="91.5" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="216.3" y1="129.8" x2="231.1" y2="129.8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="216.3" y1="125.8" x2="216.3" y2="133.8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="231.1" y1="125.8" x2="231.1" y2="133.8" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="133.83333333333334" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">25.0% <tspan font-weight="400" fill="#64748b">(1,753)</tspan></text>
+  <text x="124" y="159.50000000000003" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Paid Search</text>
+  <rect x="132" y="147.8" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="147.8" width="80.8" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="205.3" y1="155.5" x2="220.8" y2="155.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="205.3" y1="151.5" x2="205.3" y2="159.5" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="220.8" y1="151.5" x2="220.8" y2="159.5" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="159.50000000000003" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">22.1% <tspan font-weight="400" fill="#64748b">(1,487)</tspan></text>
+  <text x="124" y="185.16666666666669" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Meta Ads</text>
+  <rect x="132" y="173.5" width="225" height="15.4" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="173.5" width="49.3" height="15.4" rx="3" fill="#7c3aed" opacity="0.88"/>
+  <line x1="175.7" y1="181.2" x2="187.6" y2="181.2" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="175.7" y1="177.2" x2="175.7" y2="185.2" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="187.6" y1="177.2" x2="187.6" y2="185.2" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="185.16666666666669" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">13.5% <tspan font-weight="400" fill="#64748b">(1,722)</tspan></text>
+</g>
+<g transform="translate(506,300)">
+  <rect width="442" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="16" y="24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Payment Stage by Device</text>
+  <text x="124" y="69.66666666666667" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Desktop</text>
+  <rect x="132" y="54.7" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="54.7" width="191.5" height="22.0" rx="3" fill="#c2410c" opacity="0.88"/>
+  <line x1="318.4" y1="65.7" x2="328.0" y2="65.7" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="318.4" y1="61.7" x2="318.4" y2="69.7" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="328.0" y1="61.7" x2="328.0" y2="69.7" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="69.66666666666667" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">85.1% <tspan font-weight="400" fill="#64748b">(1,067)</tspan></text>
+  <text x="124" y="121.00000000000001" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">App</text>
+  <rect x="132" y="106.0" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="106.0" width="182.1" height="22.0" rx="3" fill="#c2410c" opacity="0.88"/>
+  <line x1="307.4" y1="117.0" x2="320.1" y2="117.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="307.4" y1="113.0" x2="307.4" y2="121.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="320.1" y1="113.0" x2="320.1" y2="121.0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="121.00000000000001" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">80.9% <tspan font-weight="400" fill="#64748b">(750)</tspan></text>
+  <text x="124" y="172.33333333333334" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" fill="#334155">Mobile</text>
+  <rect x="132" y="157.3" width="225" height="22.0" rx="3" fill="#e2e8f0"/>
+  <rect x="132" y="157.3" width="151.1" height="22.0" rx="3" fill="#c2410c" opacity="0.88"/>
+  <line x1="276.2" y1="168.3" x2="289.7" y2="168.3" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="276.2" y1="164.3" x2="276.2" y2="172.3" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="289.7" y1="164.3" x2="289.7" y2="172.3" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="365" y="172.33333333333334" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">67.2% <tspan font-weight="400" fill="#64748b">(938)</tspan></text>
+</g>
+<text x="32" y="510" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" fill="#64748b">Whiskers show 95% Wilson score confidence intervals; sample size (n) shown in parentheses.</text>
+</svg>

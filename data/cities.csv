@@ -1,0 +1,9 @@
+city_id,city_name,region,city_tier,launch_year,hub_count
+1,Mumbai,West,Tier 1,2020,18
+2,Delhi NCR,North,Tier 1,2020,21
+3,Bengaluru,South,Tier 1,2021,16
+4,Hyderabad,South,Tier 1,2021,12
+5,Chennai,South,Tier 1,2022,10
+6,Pune,West,Tier 2,2022,7
+7,Ahmedabad,West,Tier 2,2023,6
+8,Jaipur,North,Tier 2,2024,4
